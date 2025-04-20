@@ -5,6 +5,45 @@ Make sure file extension is .json otherwise face the consequences
 
 Themes are designed to be backwards/forwards compatible. Hopefully this doesn't change so you shouldn't worry too much.
 
+# Example
+This is what the current default theme as of 1.2.0 looks like:
+```
+{
+	"Name": "Studio",
+
+    "Font": "SourceSansPro",
+	"TextSize": 15,
+    "TextColor": ["MainText"],
+    "DimmedTextColor": ["DimmedText"],
+	"StrokeColor": [0, 0, 0],
+    "StrokeTransparency": 0.75,
+
+	"BorderColor": ["Border"],
+
+	"BackgroundColor": ["Light"],
+	"BackgroundImage": "",
+
+    "ForegroundColor": ["MainBackground"],
+	"ForegroundImage": "",
+
+    "UnselectedColor": ["Button"],
+    "SelectedColor": ["Button", "Pressed"],
+
+    "ToggleBackgroundColor": ["DialogMainButton"],
+	"ToggleImage": "rbxassetid://97413807029185",
+
+    "TipColor": ["MainText"],
+    "TipImage": "rbxassetid://110240163333510",
+
+	"XColor": ["MainText"],
+	"XImage": "rbxassetid://116654648035158",
+
+	"NotificationTransparency": 0,
+    "NotificationImage": "",
+    "NotificationBackgroundImage": "",
+}
+```
+
 # Types
 
 ## Color `[Number, Number, Number]`
