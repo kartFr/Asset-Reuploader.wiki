@@ -34,13 +34,13 @@ Color from current studio theme.
 ## Name `String`
 `Required`
 
+## TextSize `Number`
+`Default=15`
+
 ## Font `String` | `Font`
 `Default="SourceSansPro"`
 
 If `String` must use [Font](https://create.roblox.com/docs/reference/engine/datatypes/Font) name
-
-## TextSize `Number`
-`Default=15`
 
 ## TextColor `Color` | `StudioThemeColor`
 `Default=["MainText"]`
