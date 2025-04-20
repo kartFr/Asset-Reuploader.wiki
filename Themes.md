@@ -7,7 +7,7 @@ Themes are designed to be backwards/forwards compatible. Hopefully this doesn't 
 
 # Example
 This is what the current default theme as of 1.2.0 looks like:
-```
+```json
 {
     "Name": "Studio",
 
