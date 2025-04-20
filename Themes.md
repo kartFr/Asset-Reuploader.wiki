@@ -9,7 +9,7 @@ Themes are designed to be backwards/forwards compatible. Hopefully this doesn't 
 This is what the current default theme as of 1.2.0 looks like:
 ```
 {
-	"Name": "Studio",
+    "Name": "Studio",
 
     "Font": "SourceSansPro",
     "TextSize": 15,
