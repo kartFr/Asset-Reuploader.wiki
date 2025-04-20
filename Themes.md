@@ -39,6 +39,9 @@ Color from current studio theme.
 
 If `String` must use [Font](https://create.roblox.com/docs/reference/engine/datatypes/Font) name
 
+## TextSize `Number`
+`Default=15`
+
 ## TextColor `Color` | `StudioThemeColor`
 `Default=["MainText"]`
 
@@ -57,22 +60,24 @@ Has range of 0-1.
 
 If not set then it will be 0.75 in in dark mode and 1 in light mode.
 
-## MainBackgroundColor `Color` | `StudioThemeColor`
-`Default=["MainBackground"]`
-
-![MainBackgroundColor](https://github.com/user-attachments/assets/cd028ab2-a73f-45a4-9f3d-2fcec56c7968)
+## BorderColor `Color` | `StudioThemeColor`
+`Default=["Border"]`
 
 ## BackgroundColor `Color` | `StudioThemeColor`
 `Default=["Light"]`
 
 ![BackgroundColor](https://github.com/user-attachments/assets/2ca641c1-4596-4736-b0ba-c836381a0324)
 
-## BorderColor `Color` | `StudioThemeColor`
-`Default=["Border"]`
-
 ## BackgroundImage `String`
 
-Reccomended 488x208 image
+Recommended 500x250 image
+
+## ForegroundColor `Color` | `StudioThemeColor`
+`Default=["MainBackground"]`
+
+## ForegroundImage `String`
+
+Recommended 488x208 image
 
 ## UnselectedColor `Color` | `StudioThemeColor`
 `Default=["Button"]`
@@ -123,13 +128,13 @@ Used in list elements to remove it.
 
 ## NotificationImage `String`
 
-Reccomended 150x100 image
+Recommended 150x100 image
 
 ![NotificationImage](https://github.com/user-attachments/assets/3f33b427-d901-46e0-90b3-3b0097dd20ba)
 
 ## NotificationBackgroundImage `String`
 
-Reccomended 500x250
+Recommended 500x250
 
 ![NotificationBackgroundImage](https://github.com/user-attachments/assets/a7d752c8-9ee6-4d40-8a44-ff174c28ee01)
 
