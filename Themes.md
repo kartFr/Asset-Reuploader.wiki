@@ -1,6 +1,7 @@
 # Overview
 
-Themes are in JSON and the plugin will only accept. JSON so make sure to put that as your file extension.
+its just json vro...
+Make sure file extension is .json otherwise face the consequences
 
 Themes are designed to be backwards/forwards compatible. Hopefully this doesn't change so you shouldn't worry too much.
 
