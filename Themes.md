@@ -67,8 +67,6 @@ If not set then it will be 0.75 in in dark mode and 1 in light mode.
 ## BackgroundColor `Color` | `StudioThemeColor`
 `Default=["Light"]`
 
-![BackgroundColor](https://github.com/user-attachments/assets/2ca641c1-4596-4736-b0ba-c836381a0324)
-
 ## BackgroundImage `String`
 
 Recommended 500x250 image
